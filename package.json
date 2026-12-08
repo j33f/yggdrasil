@@ -67,7 +67,7 @@
     "socket.io": "^4.5.2",
     "socketio-jwt": "^4.6.2",
     "twittersignin": "^1.2.0",
-    "unzipper": "^0.10.11",
+    "unzipper": "^0.12.5",
     "uuid": "^8.3.2",
     "winston": "^3.8.2"
   },
